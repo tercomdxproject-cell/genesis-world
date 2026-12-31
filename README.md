@@ -1,5 +1,22 @@
 ![Genesis World teaser](https://raw.githubusercontent.com/Genesis-Embodied-AI/genesis-world/readme-assets/videos/HeroShot_Final.png)
 
+# 概　要
+- Genesis World における Go2 の強化学習と評価動画の確認を、Google Colaboratory を利用してブラウザ上で完結できるようにしています。
+- Genesis World 本体の仕様については、下部の本家 README をご参照ください。
+- 素晴らしい基盤と題材を公開されている Genesis World の作成者様・コントリビューターの皆様に心より感謝申し上げます。
+
+# 本家との変更点
+- 追加した主なファイルは `colab_go2_train_and_video.ipynb` です。
+- 本家の学習・環境コードは Colab 実行時に一時的にパッチし、終了時に復元します。
+
+
+# 使用方法
+1. GitHub 画面右上の **Fork** から、このリポジトリをフォークします。
+2. フォークしたリポジトリから `colab_go2_train_and_video.ipynb` を開くかダウンロードし、Google Colab（GPU ランタイム推奨）で開きます。
+3. 設定セルの `REPO_OWNER = "<YOUR_GITHUB_USERNAME>"` を自分の GitHub ユーザー名に書き換えます。
+4. 先頭セルから順番に実行します。
+5. 学習から動画確認まで、T4で３０分程度で実施できます。
+
 # Genesis World
 
 [![PyPI - Version](https://img.shields.io/pypi/v/genesis-world)](https://pypi.org/project/genesis-world/)
